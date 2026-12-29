@@ -25,10 +25,10 @@ Overlay ROMs together with latest OpenSpand firmware 0.51.4 or higher, and they 
 * Joystick support via OpenSpand
 
 ## HOW-TO - with OpenSpand
-In order to prepare your setup for running as a Lambda 8300 using OpenSpand
+In order to prepare your setup for running as a Lambda 8300 using OpenSpand - choose between ROM v1 or v2:
 
-* Copy Lambda8300-rom-v1/CUSTOM.ROM & CUSTOM.OVL to your SD Card
-* Copy Lambda8300-rom-v2/CUSTOM.ROM & CUSTOM.OVL to your SD Card
+* For ROM v1 - Copy Lambda8300-rom-v1/CUSTOM.ROM & CUSTOM.OVL to your SD Card
+* For ROM v2 - Copy Lambda8300-rom-v2/CUSTOM.ROM & CUSTOM.OVL to your SD Card
 * Copy MENUL1.P or MENUL2.P to your SD Card. This is a cut-down Lambda version of ZXPand Commander. Rom v1 looks for MENUL1.P and v2 looks for MENUL2.P
 * Eventually copy other programs (in P format) to the SD Card.
 
