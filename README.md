@@ -1,29 +1,35 @@
 # Running Lambda on a ZX81
-This repository provides a customized Lambda v1 rom that can be used on a real ZX81. The overlay rom to be used with [OpenSpand](https://codeberg.org/NollKollTroll/OpenSpand) interface to turn your ZX81 into a Lambda 8300.
+This repository provides a customized version of Lambda v1 AND v2 roms that can be used on a real ZX81. The overlay roms to be used with [OpenSpand](https://codeberg.org/NollKollTroll/OpenSpand) interface to turn your ZX81 into a Lambda 8300, including sound - and white text on black backgrund if enabled on OpenSpand.
 
 # WHAT is SUPPORTED
-The customized ROMs together with latest OpenSpand firmware 0.51.4 or higher, and they provides together the following features:
 
 ## Plain ZX81 only
-* Lambda 8300 rom v1 customized for ZX81 hardware (starts up with blinking cursor only). (Lambda 8300 rom v2 might come later)
+Makes your ZX81 behaves like a Lambda 8300 - either with rom v1 or v2. Loads from real tapes as well. Sound is not supported - and the display is black text on white background.
 
-## With OpenSpand interface
-* Overlay adding support for CAT and LOAD of programs from OpenSpand SD Card storage
-* SAVE'ing to OpenSpand storage using SAVE command
+* Lambda 8300 rom v1 customized for ZX81 hardware (starts up with blinking cursor only).
+* Lambda 8300 rom v2 customized for ZX81 hardware (starts with READY).
+
+## HOW-TO - with standard ZX81
+As these ROMs are 16KB (see later why) - you need to find a way to burn and fit these into your ZX81. Be aware that on a standard ZX81 additional hardware might be needed in order to display the full Lambda 8300 character set, which includes some replacements in form of gaming characters.
+
+On standard ZX81 you only need one of the .ROM files.
+* Lambda8300-rom-v1/CUSTOM.ROM
+* Lambda8300-rom-v2/CUSTOM.ROM
+
+## With OpenSpand interface fw 0.51.4
+Overlay ROMs together with latest OpenSpand firmware 0.51.4 or higher, and they provides together the following features:
+
+* Overlay adding support for CAT, LOAD and SAVE of programs from OpenSpand SD Card storage
 * Lambda 8300 beeper support
 * Lambda 8300 specific characters, as some of the standard ZX81 has been changed to more gaming oriented.
 * Joystick support via OpenSpand
 
-# HOW-TO - with standard ZX81
-The CUSTOM.ROM provided is a 16KB ROM (compared to standard 8K ROM), so some modification is needed in order to use it. It has been tested with my own external-rom-interface, which will be improved to get better support. For many cases this setup does not provide the Lambda specific characters - mainly because of 1) On Lambda character bitmaps are provided by ULA 2) The way the ZX81 display system works. Using OpenSpand fixes this anyway.
-
-
-# HOW-TO - with OpenSpand
+## HOW-TO - with OpenSpand
 In order to prepare your setup for running as a Lambda 8300 using OpenSpand
 
-* Copy the zx81*.rom to your SD Card and rename to CUSTOM.COM
-* Copy the zx81*.ovl to your SD Card and rename to CUSTOM.OVL
-* Copy LCMDR.P to your SD Card. This is a cut-down Lambda version of ZXPand Commander. It is not recommended for now to rename this to MENU.P, as starting up as a ZX81 with this can lead to unknown disruptions of the setup.
+* Copy Lambda8300-rom-v1/CUSTOM.ROM & CUSTOM.OVL to your SD Card
+* Copy Lambda8300-rom-v2/CUSTOM.ROM & CUSTOM.OVL to your SD Card
+* Copy MENUL1.P or MENUL2.P to your SD Card. This is a cut-down Lambda version of ZXPand Commander. Rom v1 looks for MENUL1.P and v2 looks for MENUL2.P
 * Eventually copy other programs (in P format) to the SD Card.
 
 Now assemble your setup and put the SD Card into the interface and power up. When ready you need to configure OpenSpand for this setup.
